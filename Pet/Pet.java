@@ -1,4 +1,5 @@
 package Pet;
+
 public class Pet {
 
     
@@ -12,13 +13,13 @@ public class Pet {
 
     
     public Pet() {
-        this.nome = "";
-        this.especie = "";
-        this.idade = 0;
-        this.peso = 0;
-        this.energia = 100;
-        this.fome = 100;
-        this.felicidade = 100;
+          this.nome = "";
+            this.especie = "";
+          this.idade = 0;
+            this.peso = 0;
+          this.energia = 100;
+            this.fome = 100;
+          this.felicidade = 100;
     }
 
     
